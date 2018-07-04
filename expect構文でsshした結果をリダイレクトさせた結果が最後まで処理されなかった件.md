@@ -8,13 +8,13 @@ expectコマンドは対話型のコマンドを自動化する。
 
 以下のように書く。　　
 ## 例文
-`expect -c "
- set timeout 10
- spawn "sudo service network-manager restart"
- expect \"sudo\"
- send \"your password"
- exit 0
-"`
+`expect -c "  
+ set timeout 10  
+ spawn "sudo service network-manager restart"  
+ expect \"sudo\"  
+ send \"your password"  
+ exit 0  
+"`  
 
 expectコマンドを使ってsshログインするとする。
 接続先のサーバ内で標準出力された結果を接続元のサーバ内のファイルにリダイレクトさせる場合、
